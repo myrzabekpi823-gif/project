@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книги — Онлайн Книжный Магазин</title>
+
+  <!-- Общие стили -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Иконки -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fa-solid fa-book-open"></i> Онлайн Книжный Магазин</h1>
+    <nav>
+      <a href="index.html"><i class="fa-solid fa-house icon"></i>Главная</a>
+      <a href="books.html" class="active"><i class="fa-solid fa-book icon"></i>Книги</a>
+      <a href="cart.html"><i class="fa-solid fa-cart-shopping icon"></i>Корзина</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info icon"></i>О нас</a>
+      <a href="contacts.html"><i class="fa-solid fa-envelope icon"></i>Контакты</a>
+    </nav>
+  </header>
+
+  <main class="books-page">
+    <h2>Наш каталог книг</h2>
+
+    <div class="books-grid">
+
+      <!-- Айтматов -->
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/11145123-L.jpg" alt="Белый пароход">
+        <h3>Белый пароход</h3>
+        <p class="author">Чингиз Айтматов</p>
+        <p class="genre">Роман, Драма</p>
+        <p class="description">История мальчика, мечтающего о чудесах и чистом мире...</p>
+        <p class="price">650 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Белый пароход', 650, 'https://covers.openlibrary.org/b/id/11145123-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/11145125-L.jpg" alt="Прощай, Гульсары">
+        <h3>Прощай, Гульсары</h3>
+        <p class="author">Чингиз Айтматов</p>
+        <p class="genre">Повесть, Драма</p>
+        <p class="description">Глубокая история дружбы человека и его коня...</p>
+        <p class="price">550 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Прощай, Гульсары', 550, 'https://covers.openlibrary.org/b/id/11145125-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <!-- Русская классика -->
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/9875276-L.jpg" alt="Война и мир">
+        <h3>Война и мир</h3>
+        <p class="author">Лев Толстой</p>
+        <p class="genre">Роман, История</p>
+        <p class="description">Эпическая история России и человеческих судеб...</p>
+        <p class="price">750 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Война и мир', 750, 'https://covers.openlibrary.org/b/id/9875276-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10592825-L.jpg" alt="Преступление и наказание">
+        <h3>Преступление и наказание</h3>
+        <p class="author">Фёдор Достоевский</p>
+        <p class="genre">Психология, Драма</p>
+        <p class="description">История борьбы человека с собственной совестью...</p>
+        <p class="price">690 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Преступление и наказание', 690, 'https://covers.openlibrary.org/b/id/10592825-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <!-- Зарубежные книги -->
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10595820-L.jpg" alt="Гарри Поттер и философский камень">
+        <h3>Гарри Поттер и философский камень</h3>
+        <p class="author">Дж. К. Роулинг</p>
+        <p class="genre">Фэнтези, Приключения</p>
+        <p class="description">Первая история о мальчике, который выжил...</p>
+        <p class="price">800 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Гарри Поттер и философский камень', 800, 'https://covers.openlibrary.org/b/id/10595820-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10431684-L.jpg" alt="Маленький принц">
+        <h3>Маленький принц</h3>
+        <p class="author">Антуан де Сент-Экзюпери</p>
+        <p class="genre">Сказка, Философия</p>
+        <p class="description">История о доброте, дружбе и истинных ценностях...</p>
+        <p class="price">500 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Маленький принц', 500, 'https://covers.openlibrary.org/b/id/10431684-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="1984">
+        <h3>1984</h3>
+        <p class="author">Джордж Оруэлл</p>
+        <p class="genre">Антиутопия, Политика</p>
+        <p class="description">Мир тотального контроля и борьба за свободу...</p>
+        <p class="price">720 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('1984', 720, 'https://covers.openlibrary.org/b/id/8231856-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10982267-L.jpg" alt="Унесённые ветром">
+        <h3>Унесённые ветром</h3>
+        <p class="author">Маргарет Митчелл</p>
+        <p class="genre">Роман, История</p>
+        <p class="description">Любовь и выживание во времена американской войны...</p>
+        <p class="price">850 KGS</p>
+        <p class="availability in-stock">В наличии</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button class="btn" onclick="addToCart('Унесённые ветром', 850, 'https://covers.openlibrary.org/b/id/10982267-L.jpg')">
+          🛒 В корзину
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Онлайн Книжный Магазин. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

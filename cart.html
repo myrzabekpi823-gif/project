@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — Онлайн Книжный Магазин</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fa-solid fa-book-open"></i> Онлайн Книжный Магазин</h1>
+    <nav>
+      <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a>
+      <a href="books.html"><i class="fa-solid fa-book"></i> Книги</a>
+      <a href="cart.html" class="active"><i class="fa-solid fa-cart-shopping"></i> Корзина</a>
+    </nav>
+  </header>
+
+  <main class="cart-page">
+    <h2>🛒 Ваша корзина</h2>
+
+    <div class="cart-container">
+      <div id="cart-items"></div>
+
+      <div class="cart-summary">
+        <p id="total">Итого: 0 KGS</p>
+        <div class="cart-buttons">
+          <button class="btn danger" onclick="clearCart()">🧹 Очистить</button>
+          <button class="btn" onclick="window.location.href='checkout.html'">💳 Оформить заказ</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Онлайн Книжный Магазин. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

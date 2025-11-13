@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Оплата заказа — Онлайн Книжный Магазин</title>
+
+  <!-- Подключаем стили -->
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <header>
+    <h1><i class="fa-solid fa-credit-card"></i> Оплата заказа</h1>
+    <nav>
+      <a href="index.html"><i class="fa-solid fa-house"></i> Главная</a>
+      <a href="books.html"><i class="fa-solid fa-book"></i> Книги</a>
+      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Корзина</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Введите данные для оплаты</h2>
+
+    <!-- Карта -->
+    <div class="card-container" id="card-container">
+      <div class="card" id="credit-card">
+        <!-- Лицевая сторона -->
+        <div class="card front">
+          <div class="card-number" id="display-number">#### #### #### ####</div>
+          <div class="card-holder" id="display-name">ИМЯ ВЛАДЕЛЬЦА</div>
+          <div class="card-exp" id="display-exp">MM/YY</div>
+          <div class="card-logo">VISA</div>
+        </div>
+
+        <!-- Задняя сторона -->
+        <div class="card back">
+          <div class="black-strip"></div>
+          <div class="cvv-box" id="display-cvv">***</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Форма -->
+    <form onsubmit="handlePayment(event)">
+      <label for="card-name">Имя владельца карты:</label>
+      <input
+        type="text"
+        id="card-name"
+        placeholder="Иван Иванов"
+        required
+        oninput="updateName(this.value)"
+      />
+
+      <label for="card-number">Номер карты:</label>
+      <input
+        type="text"
+        id="card-number"
+        placeholder="1234 5678 9012 3456"
+        required
+        maxlength="19"
+        oninput="updateNumber(this)"
+      />
+
+      <div class="row">
+        <div class="field">
+          <label for="card-exp">Срок действия:</label>
+          <input
+            type="text"
+            id="card-exp"
+            placeholder="MM/YY"
+            required
+            maxlength="5"
+            oninput="updateExp(this)"
+          />
+        </div>
+
+        <div class="field">
+          <label for="card-cvv">CVV:</label>
+          <input
+            type="text"
+            id="card-cvv"
+            placeholder="123"
+            required
+            maxlength="3"
+            onfocus="flipCard(true)"
+            onblur="flipCard(false)"
+            oninput="updateCVV(this.value)"
+          />
+        </div>
+      </div>
+
+      <button type="submit">ОПЛАТИТЬ ЗАКАЗ</button>
+    </form>
+  </main>
+
+  <footer>
+    © 2025 Онлайн Книжный Магазин. Все права защищены.
+  </footer>
+
+  <!-- Подключаем JS -->
+  <script src="script.js"></script>
+</body>
+</html>
